@@ -37,6 +37,9 @@ with st.sidebar:
         "data upload → exploration → model training → evaluation → prediction."
     )
 
+    st.divider()
+    st.caption("© foocy 2026")
+
 # --- Session State Initialisation ---
 for key in ["df", "algo", "target", "features", "split_ratio",
             "X_train", "X_test", "y_train", "y_test", "scaler",
